@@ -1,0 +1,2 @@
+# odoo-tus
+odoo practice
